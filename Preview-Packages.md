@@ -14,7 +14,8 @@ To find the package for the latest successful build of a PR you are interested i
 
 Expanding this by clicking the `Show all checks` on the right side will show you all the completed check that were made using the code from this PR. An example can be seen below.
 
-![A screenshot of the GitHub status overview for a pull request](https://github.com/jfversluis/Plugin.Maui.Audio/assets/939291/5ed45fb9-67fa-4927-a1a4-a208b39c9b42)
+![A screenshot of the GitHub status overview for a pull request](https://github.com/jfversluis/Plugin.Maui.Audio/assets/939291/e8704323-1ed3-4480-b94b-1ecc13027ec2)
+
 
 The last status will show the version number of the last generated NuGet package for this pull request. Install that to test out the latest changes for this PR. Install it by adding the NuGet feed to your Visual Studio and install the NuGet package as usual, taking into account the version number of this status check.
 
