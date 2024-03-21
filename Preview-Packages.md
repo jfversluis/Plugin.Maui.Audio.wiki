@@ -8,7 +8,7 @@ Feed URL: [https://jfversluis.pkgs.visualstudio.com/Plugin.Maui.Audio/_packaging
 
 🚨 The Pull Request feed is automatically built from PRs that are submitted. They may contain untested features, unreviewed fixes, and code which has not been validated. It is important to understand these risks before pulling a package from the feed.
 
-That said, the Pull Request feed is a great feed to help other developers test and review their features before they are added to the Toolkit, or if you just need the fix from the PR before it's released by the team.
+That said, the Pull Request feed is a great feed to help other developers test and review their features before they are added to this library, or if you just need the fix from the PR before it's released officially.
 
 To find the package for the latest successful build of a PR you are interested in, at the bottom of the PR listing there will be a Checks block.
 
